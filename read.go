@@ -89,6 +89,9 @@ func readFile(tarBytes []byte, path string) ([]byte, error) {
 		if err == io.EOF {
 			return nil, fmt.Errorf("file %s not found", path)
 		}
+		if err != nil {
+			return nil, err
+		}
 
 		if h.Name == path {
 			return io.ReadAll(t)

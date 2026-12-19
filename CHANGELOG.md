@@ -2,11 +2,10 @@
 
 ## Unreleased
 
-### Changes
-
--  Add ReadApkIndexEntries to read every entry in an APKINDEX, Official 
+- Add ReadApkIndexEntries to read every entry in an APKINDEX, Official 
    repository only has a single version, but third party repositories 
    can have multiple versions, this function exposes all of them.
+- Return an error instead of panicking when reading a malformed tar
 
 ## 2.1.2 - 2025-12-17
 
