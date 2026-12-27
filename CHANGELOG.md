@@ -6,6 +6,7 @@
    repository only has a single version, but third party repositories 
    can have multiple versions, this function exposes all of them.
 - Return an error instead of panicking when reading a malformed tar
+- Add CompareVersions and ValidVersion, which follow apk's version rules
 
 ## 2.1.2 - 2025-12-17
 
