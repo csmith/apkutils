@@ -13,5 +13,7 @@ Specifically it can:
 - Given the package information from an APKINDEX, recursively resolve
   dependencies of packages to generate a bill of materials/list of packages
   to install. See `examples/flatten-dependencies`
+- Validate and compare package versions using apk's own rules. See
+  `CompareVersions` and `ValidVersion`.
 
 Contributions of further functions or enhancements are welcome!
